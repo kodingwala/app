@@ -1,0 +1,6 @@
+{
+  "name": "HealthBuddy",
+  "description": "Your Daily Health Companion - Medicine, Food, Hydration and Appointment Tracker with Emergency SOS and Smart Notifications",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
